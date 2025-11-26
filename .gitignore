@@ -1,0 +1,48 @@
+Here is a clean, standard **.gitignore** for your Python multi-agent project:
+
+```
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+*.env
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Colab / notebook artifacts
+project.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.cache/
+
+# PyCharm
+.idea/
+
